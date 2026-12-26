@@ -2,7 +2,9 @@
 
 Программируемая терминальная среда для текстовых MUD. Цель MVP — Telnet, управление с клавиатуры, речь и брайлевские сообщения на Windows 10 и 11 x86-64.
 
-Сейчас готово окружение M01.1. Запускаемого клиента пока нет. [Дорожная карта](docs/roadmap.md) · [План прототипа](docs/milestones/m01.md) · [Исследовательские пробы](experiments/README.md) · [Архитектура](docs/architecture/decisions.md)
+В M01.2 доступны [пробы SDL2 и SDL3](experiments/sdl/README.md) и [результаты на Windows 11](docs/research/m012-sdl.md). Запускаемого клиента пока нет. [Дорожная карта](docs/roadmap.md) · [План прототипа](docs/milestones/m01.md) · [Исследовательские пробы](experiments/README.md) · [Архитектура](docs/architecture/decisions.md)
+
+В M01.3 добавлены [пробы сервиса NVDA](experiments/accessibility/README.md). [Проверены речь и сообщения на Bluetooth-дисплее](docs/research/m013-accessibility.md).
 
 ## Подготовка в PowerShell
 
@@ -23,7 +25,7 @@ npm.cmd run typecheck
 uv run --locked python -m pytest -q
 ```
 
-Тесты проверяют интерпретатор, запуск асинхронного callback и преобразование Unicode через UTF-8 на генерируемых примерах. Они работают без окна, SDL, NVDA и сетевого сервера. Для зависимостей используйте uv.lock и package-lock.json. Node.js нужен только при разработке.
+Тесты проверяют интерпретатор, асинхронный callback, UTF-8 и редактирование графем на генерируемых примерах. Они работают без окна, SDL, NVDA и сетевого сервера. Для зависимостей используйте uv.lock и package-lock.json. Node.js нужен только при разработке.
 
 [GitHub Actions](.github/workflows/ci.yml) повторяет проверки на Windows x64 с версией CPython из [.python-version](.python-version). Ruff и Pyright настроены на Python 3.15. Облачный runner не заменяет проверку на обеих настольных ОС и физических устройствах.
 

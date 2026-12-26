@@ -2,7 +2,7 @@
 
 Срез M0 на 26.12.2026 · [Архитектура](../architecture/decisions.md) · [Риски](technical-risks.md)
 
-**Рекомендация для прототипа** — обычный CPython 3.15.3 на Windows 10 и 11 x86-64, uv, asyncio, telnetlib3, сравнение SDL3 и SDL2 с соответствующими TTF и Mixer, прямой NVDA Controller Client и сравнительный тест Tolk. Для поставки проверить каталог с встраиваемым CPython. Выбор обусловлен доступностью исходных API из Python и необходимостью загружать пакеты после установки.
+**Рекомендация для прототипа** — обычный CPython 3.15.3 на Windows 10 и 11 x86-64, uv, asyncio, telnetlib3, сравнение SDL3 и SDL2 с соответствующими TTF и Mixer, только NVDA Controller Client за ScreenReaderService. Для поставки проверить каталог с встраиваемым CPython. Выбор обусловлен доступностью исходных API из Python и необходимостью загружать пакеты после установки.
 
 В таблицах версии, лицензии и API — сведения авторов и наблюдения по артефактам. Оценка зрелости и выбор — инженерное суждение. Номера отражают исследованный срез, совместный lock и испытания ABI предстоят. Дата релиза не даёт гарантии сопровождения. Ссылки PyPI ведут на конкретные публикации, для SDL также выполнены ограниченные пробы запуска.
 
@@ -73,12 +73,12 @@
 
 | Кандидат | Подтверждено | Оценка |
 |---|---|---|
-| [NVDA Controller Client](https://github.com/nvaccess/nvda/blob/master/extras/controllerClient/readme.md), [пример Python](https://github.com/nvaccess/nvda/blob/master/extras/controllerClient/examples/example_python.py) | LGPL-2.1 для клиентского API. DLL предоставляет проверку NVDA, речь, отмену и брайлевское сообщение | Предпочтителен для первой проверки с NVDA. Меньше промежуточных драйверов, есть пример ctypes. Не обеспечивает сам по себе дерево доступности или маршрутизацию курсора. |
-| [Tolk](https://github.com/dkager/tolk), [LGPLv3](https://github.com/dkager/tolk/blob/master/LICENSE.txt) | Поддерживает разные чтецы, определение возможностей, Speak, Braille, Silence, опциональный SAPI. Непотокобезопасен, часть драйверов использует COM. По [метаданным](https://api.github.com/repos/dkager/tolk) последний push в 2024 | Сравнить на том же корпусе. Полезнее при обязательной поддержке нескольких чтецов. Сериализовать Load → вызовы → Unload на одном потоке. Не применять Output для независимых каналов. Проверить каждую драйверную DLL отдельно. |
-| [cytolk 0.1.13](https://pypi.org/project/cytolk/0.1.13/), [accessible-output2 0.17](https://pypi.org/project/accessible-output2/0.17/) | Публикации 2023 и 2022 соответственно. Для cytolk есть ABI-зависимые wheels | Совместимость с 3.15 и комплект лицензий нативных частей не подтверждены. Дополнительные обёртки не включать до проверки. |
-| [UI Automation](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-providersoverview), [SAPI](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms723602(v=vs.85)) | Windows API для предоставления доступных элементов и для синтеза речи соответственно | UIA исследовать для системной навигации и диапазонов текста. SAPI — возможный речевой резерв без Брайля, только по настройке пользователя во избежание двойной речи. |
+| [NVDA Controller Client](https://github.com/nvaccess/nvda/blob/master/extras/controllerClient/readme.md), [пример Python](https://github.com/nvaccess/nvda/blob/master/extras/controllerClient/examples/example_python.py) | LGPL-2.1 для клиентского API. DLL предоставляет проверку NVDA, речь, отмену и брайлевское сообщение | Выбран для MVP. Меньше промежуточных драйверов, есть пример ctypes. Не обеспечивает сам по себе дерево доступности или маршрутизацию курсора. |
+| [Accessible Output 2](https://pypi.org/project/accessible-output2/0.17/) | Обёртка нескольких экранных дикторов. На CPython 3.15.3 проверены импорт и обнаружение NVDA. | [Результаты проверки](accessible-output.md). Не включать в зависимости MVP. |
+| [ScreenReaderService](../../experiments/accessibility/service.py) | Внутренний сервис прототипа предоставляет явную точку подключения адаптера. | В MVP доступен только NVDA Controller Client. |
+| [UI Automation](https://learn.microsoft.com/en-us/windows/win32/winauto/uiauto-providersoverview) | Интерфейсы Windows для предоставления доступных элементов. | Рассмотреть после MVP, если потребуется системная навигация по тексту. |
 
-Для NVDA и Tolk зафиксировать версию фактически полученного SDK, разрядность DLL, хеш, лицензию и соответствующие исходники. При поставке динамических библиотек сверить условия замены и уведомлений [LGPL 2.1 §6](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html) и [LGPL 3 §4](https://github.com/dkager/tolk/blob/master/LICENSE.txt). Выбор прямого NVDA для первого теста не исключает Tolk.
+При поставке клиентской DLL NVDA сверить исходники, версию, разрядность, хеш, лицензию, условия замены и уведомлений [LGPL 2.1 §6](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html).
 
 ## Telnet
 

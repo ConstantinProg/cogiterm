@@ -1,0 +1,788 @@
+{
+  "cycles": {
+    "direct": [
+      3.4776,
+      1.444,
+      1.0125,
+      0.9438,
+      0.6683,
+      0.9684,
+      0.6553,
+      0.6047,
+      0.5328,
+      0.509
+    ],
+    "tolk": [
+      5.1095,
+      2.4145,
+      2.1966,
+      2.1209,
+      1.8896,
+      1.9232,
+      1.8555,
+      2.0161,
+      1.8853,
+      1.9848
+    ]
+  },
+  "direct-both": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "direct",
+    "action": "both",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.1638,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "speech",
+        "ms": 0.781,
+        "code": 0
+      },
+      {
+        "call": "braille",
+        "ms": 0.2507,
+        "code": 0
+      }
+    ],
+    "load_ms": 1.2354
+  },
+  "direct-desktop": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "direct",
+    "action": "detect",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.3616,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0688,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.048,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0416,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0436,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0526,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0506,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0504,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0466,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0454,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0489,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0503,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0474,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0445,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0519,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0536,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.047,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0468,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0412,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.042,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0647,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0501,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0434,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0413,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0481,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0531,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0445,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0446,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0448,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "detect",
+        "ms": 0.0444,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      }
+    ],
+    "load_ms": 3.0715
+  },
+  "direct-sandbox": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "direct",
+    "action": "detect",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.1741,
+        "rpc": 1722,
+        "reader": null,
+        "ready": false,
+        "speech": null,
+        "braille": null
+      }
+    ],
+    "load_ms": 2.27
+  },
+  "direct-speech": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "direct",
+    "action": "speech",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.3501,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": null,
+        "braille": null
+      },
+      {
+        "call": "speech",
+        "ms": 0.7409,
+        "code": 0
+      }
+    ],
+    "load_ms": 2.7709
+  },
+  "sdl2-direct": {
+    "sdl": 2,
+    "driver": "direct",
+    "video": "windows",
+    "versions": [
+      "2.32.10",
+      "2.24.0",
+      "2.8.2"
+    ],
+    "rpc": 0,
+    "reader": "NVDA",
+    "ready": true,
+    "speech": null,
+    "braille": null,
+    "same_thread": true
+  },
+  "sdl2-tolk": {
+    "sdl": 2,
+    "driver": "tolk",
+    "video": "windows",
+    "versions": [
+      "2.32.10",
+      "2.24.0",
+      "2.8.2"
+    ],
+    "rpc": 0,
+    "reader": "NVDA",
+    "ready": true,
+    "speech": true,
+    "braille": true,
+    "same_thread": true
+  },
+  "sdl3-direct": {
+    "sdl": 3,
+    "driver": "direct",
+    "video": "windows",
+    "versions": [
+      "3.4.22",
+      "3.2.2",
+      "3.2.6"
+    ],
+    "rpc": 0,
+    "reader": "NVDA",
+    "ready": true,
+    "speech": null,
+    "braille": null,
+    "same_thread": true
+  },
+  "sdl3-tolk": {
+    "sdl": 3,
+    "driver": "tolk",
+    "video": "windows",
+    "versions": [
+      "3.4.22",
+      "3.2.2",
+      "3.2.6"
+    ],
+    "rpc": 0,
+    "reader": "NVDA",
+    "ready": true,
+    "speech": true,
+    "braille": true,
+    "same_thread": true
+  },
+  "tolk-both": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "tolk",
+    "action": "both",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.5751,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "speech",
+        "ms": 0.6075,
+        "code": 0
+      },
+      {
+        "call": "braille",
+        "ms": 0.5401,
+        "code": 0
+      }
+    ],
+    "load_ms": 5.7186
+  },
+  "tolk-desktop": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "tolk",
+    "action": "detect",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 1.0046,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.5561,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3863,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4079,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.1231,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.6222,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4123,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3926,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.409,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4068,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3836,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4135,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4349,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4039,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4566,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.5526,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.558,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.2199,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4954,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3211,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3315,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4455,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.1728,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4222,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3987,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3654,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.1488,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.1418,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.1424,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.1351,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      }
+    ],
+    "load_ms": 5.6837
+  },
+  "tolk-sandbox": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "tolk",
+    "action": "detect",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.203,
+        "rpc": 1722,
+        "reader": null,
+        "ready": false,
+        "speech": false,
+        "braille": false
+      }
+    ],
+    "load_ms": 4.7888
+  },
+  "tolk-speech": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "driver": "tolk",
+    "action": "speech",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.8288,
+        "rpc": 0,
+        "reader": "NVDA",
+        "ready": true,
+        "speech": true,
+        "braille": true
+      },
+      {
+        "call": "speech",
+        "ms": 0.5701,
+        "code": 0
+      }
+    ],
+    "load_ms": 7.7699
+  }
+}

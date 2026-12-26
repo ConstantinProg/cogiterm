@@ -1,0 +1,323 @@
+{
+  "service-detect": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "action": "detect",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.254,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0155,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0111,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0111,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0114,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0113,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.047,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0747,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0514,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.051,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0494,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0937,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0215,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0132,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0111,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0109,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0105,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0109,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0215,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0107,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0109,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0105,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0108,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0106,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0106,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0106,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0106,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0176,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0109,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0108,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      }
+    ],
+    "load_ms": 1.5744
+  },
+  "nvda-cycles": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "action": "cycles",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 1.5296,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.4649,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.2902,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3816,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3466,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3868,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.33,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3537,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.2789,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.3274,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      }
+    ]
+  },
+  "sdl2-service": {
+    "sdl": 2,
+    "video": "windows",
+    "versions": [
+      "2.32.10",
+      "2.24.0",
+      "2.8.2"
+    ],
+    "reader": "NVDA",
+    "code": 0,
+    "ready": true,
+    "same_thread": true
+  },
+  "sdl3-service": {
+    "sdl": 3,
+    "video": "windows",
+    "versions": [
+      "3.4.22",
+      "3.2.2",
+      "3.2.6"
+    ],
+    "reader": "NVDA",
+    "code": 0,
+    "ready": true,
+    "same_thread": true
+  }
+}

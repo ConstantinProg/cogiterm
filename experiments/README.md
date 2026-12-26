@@ -6,8 +6,8 @@
 
 | Подэтап | Пробы из плана |
 |---|---|
-| M01.2 | A и визуальная часть B — SDL2 и SDL3 |
-| M01.3 | B — NVDA, Tolk, речь и брайлевские сообщения |
+| [M01.2](sdl/README.md) | A и визуальная часть B — SDL2 и SDL3. [Результаты](../docs/research/m012-sdl.md) |
+| [M01.3](accessibility/README.md) | B — NVDA, речь и брайлевские сообщения. [Результаты](../docs/research/m013-accessibility.md) |
 | M01.4 | C — Telnet, Unicode, ANSI и границы строк |
 | M01.5 | D — asyncio, SDL и порядок событий |
 | M01.6 | E и F — расширения, зависимости и portable ZIP |

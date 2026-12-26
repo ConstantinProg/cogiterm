@@ -1,0 +1,23 @@
+# Local development
+/.tools/
+/.venv/
+/node_modules/
+/lyntin-4.2/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+artifacts/
+.env
+.env.*
+!.env.example
+*.log
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

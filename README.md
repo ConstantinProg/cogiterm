@@ -6,9 +6,10 @@
 
 ## Подготовка в PowerShell
 
-Нужны CPython 3.14 x64, [uv](https://docs.astral.sh/uv/getting-started/installation/) 0.14.0 и Node.js 24 с npm для официального Pyright. Если uv уже распакован в локальную папку .tools, добавьте её в PATH текущей сессии командой `$env:Path = "$PWD\.tools;$env:Path"`.
+Для разработки используем CPython 3.15.3 x64. Нужны [uv](https://docs.astral.sh/uv/getting-started/installation/) 0.14.0 и Node.js 24 с npm для официального Pyright. Если uv уже распакован в локальную папку .tools, добавьте её в PATH текущей сессии командой `$env:Path = "$PWD\.tools;$env:Path"`.
 
 ```powershell
+uv python install 3.15.3
 uv sync --locked
 npm.cmd ci --ignore-scripts
 ```
@@ -24,6 +25,6 @@ uv run --locked python -m pytest -q
 
 Тесты проверяют интерпретатор, запуск асинхронного callback и преобразование Unicode через UTF-8 на генерируемых примерах. Они работают без окна, SDL, NVDA и сетевого сервера. Для зависимостей используйте uv.lock и package-lock.json. Node.js нужен только при разработке.
 
-[GitHub Actions](.github/workflows/ci.yml) повторяет проверки на Windows x64 с Python 3.14 и 3.15. Версия 3.14 остаётся базовой для анализа типов. Облачный runner не заменяет проверку на обеих настольных ОС и физических устройствах.
+[GitHub Actions](.github/workflows/ci.yml) повторяет проверки на Windows x64 с версией CPython из [.python-version](.python-version). Ruff и Pyright настроены на Python 3.15. Облачный runner не заменяет проверку на обеих настольных ОС и физических устройствах.
 
 Условия заимствования кода и происхождение Lyntin описаны в [исследовании](docs/research/lyntin.md). Исходники Lyntin в поставку этого этапа не входят.

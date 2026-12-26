@@ -3,6 +3,7 @@
 import asyncio
 import platform
 import sys
+from pathlib import Path
 
 import pytest
 from hypothesis import given
@@ -11,7 +12,8 @@ from hypothesis import strategies as st
 
 def test_interpreter() -> None:
     assert sys.implementation.name == "cpython"
-    assert (3, 14) <= sys.version_info[:2] < (3, 16)
+    pin = Path(__file__).resolve().parents[1] / ".python-version"
+    assert platform.python_version() == pin.read_text(encoding="utf-8").strip()
     if sys.platform == "win32":
         assert platform.machine().lower() in {"amd64", "x86_64"}
         assert sys.maxsize == 2**63 - 1

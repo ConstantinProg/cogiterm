@@ -8,8 +8,8 @@
 |---|---|
 | [M01.2](sdl/README.md) | A и визуальная часть B — SDL2 и SDL3. [Результаты](../docs/research/m012-sdl.md) |
 | [M01.3](accessibility/README.md) | B — NVDA, речь и брайлевские сообщения. [Результаты](../docs/research/m013-accessibility.md) |
-| M01.4 | C — Telnet, Unicode, ANSI и границы строк |
-| M01.5 | D — asyncio, SDL и порядок событий |
-| M01.6 | E и F — расширения, зависимости и portable ZIP |
+| [M01.4](telnet/README.md) | C — Telnet, Unicode, ANSI и границы строк. [Результаты](../docs/research/m014-telnet.md) |
+| [M01.5](loop/README.md) | D — asyncio, SDL и порядок событий. [Результаты](../docs/research/m015-loop.md) |
+| [M01.6](portable/README.md) | E и F — расширения, зависимости и portable ZIP. [Результаты](../docs/research/m016-portable.md) |
 
 Указывайте режим запуска. Только headless-проверки из tests запускаются в базовом CI. Для аппаратных испытаний записывайте версии Windows, устройств и драйверов отдельно.

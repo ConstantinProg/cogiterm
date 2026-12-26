@@ -1,0 +1,32 @@
+replay Windows-11-10.0.26300-SP0 3.15.3 5.0.3
+reference 44 fffec9fffe56fffcc9fffc566c6f6f6b0d0a
+once 43 6c6f6f6b0d0a
+echo-sga 16 fffd01fffb03
+unknown 7 fffefefffcfe
+ttype-naws 13 fffb18fffa1800434f47495445524dfff0fffb1ffffa1f00500018fff0
+eor 16 fffd19
+nvt 7 -
+binary 12 fffd00fffb00
+utf8-eof 3 -
+broken-iac 5 -
+reconnect 5 -
+broken-sb 4 -
+broken-csi 6 -
+continue 13 -
+burst 202 6c6f6f6b0d0a
+loopback Windows-11-10.0.26300-SP0 3.15.3 5.0.3
+reference 43 fffec9fffe56fffcc9fffc566c6f6f6b0d0a
+once 42 6c6f6f6b0d0a
+echo-sga 15 fffd01fffb03
+unknown 6 fffefefffcfe
+ttype-naws 12 fffb18fffa1800434f47495445524dfff0fffb1ffffa1f00500018fff0
+eor 15 fffd19
+nvt 6 -
+binary 11 fffd00fffb00
+utf8-eof 2 -
+broken-iac 4 -
+reconnect 4 -
+broken-sb 3 -
+broken-csi 5 -
+continue 12 -
+burst 3400 6c6f6f6b0d0a

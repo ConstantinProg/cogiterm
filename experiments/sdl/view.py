@@ -14,7 +14,15 @@ def window_dpi(title: str) -> int:
     return int(user.GetDpiForWindow(c.c_void_p(hwnd))) if hwnd else 0
 
 
-def draw(n: Native, draft: Draft, first: int, scale: float, audio: str) -> tuple[int, int]:
+def draw(
+    n: Native,
+    draft: Draft,
+    first: int,
+    scale: float,
+    audio: str,
+    *,
+    history: tuple[str, ...] | None = None,
+) -> tuple[int, int]:
     s, t = n.s, n.ttf
     target = n.require(s.SDL_GetWindowSurface(n.window))
     width, height = target.contents.w, target.contents.h
@@ -56,7 +64,7 @@ def draw(n: Native, draft: Draft, first: int, scale: float, audio: str) -> tuple
         12,
         accent,
     )
-    for i, line in enumerate(rows(first)):
+    for i, line in enumerate(rows(first) if history is None else history):
         y = 16 + (i + 1) * step
         if y + step < height - 3 * step:
             label(line, 20, y, normal if i % 2 else muted)
@@ -72,7 +80,9 @@ def draw(n: Native, draft: Draft, first: int, scale: float, audio: str) -> tuple
     else:
         s.SDL_SetTextInputRect(c.byref(rect))
     label(
-        "F2   Масштаб     PgUp / PgDn   История     Ctrl+V   Вставить     Esc   Выход",
+        "F2   Масштаб     PgUp / PgDn   История     Ctrl+V   Вставить     Esc   Выход"
+        if history is None
+        else "M01.5    Автоматическая проба    Esc   Выход",
         20,
         height - step,
         muted,

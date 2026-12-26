@@ -4,7 +4,7 @@ M0 · 26.12.2026 · [Технологии](technology-stack.md) · [Проток
 
 Открытые риски. Основание каждого пункта — документация или наблюдение по исходникам. Последствия, меры и критерии ниже предложены для проверки. P0 блокирует соответствующее направление до испытания или согласования, P1 требует решения до включения функции в MVP. Числа — начальные пороги прототипа.
 
-Для Windows 10 и 11 x86-64 проверки R01–R03, R10 и R11 выполняются для обеих веток из [сравнения SDL](technology-stack.md). Вариант SDL2 использует [PollEvent](https://wiki.libsdl.org/SDL2/SDL_PollEvent), [текстовый ввод](https://wiki.libsdl.org/SDL2/SDL_StartTextInput), [TTF](https://wiki.libsdl.org/SDL2_ttf/TTF_RenderUTF8_Blended) и [каналы Mixer](https://wiki.libsdl.org/SDL2_mixer/Mix_ChannelFinished). Вариант SDL3 описан ниже. Риски R05 и R06 относятся только к включению соответствующих опций. Для базового MVP проверить отказ от предложений GMCP и MCCP2 без потери соединения.
+Для Windows 11 x86-64 проверки R01–R03, R10 и R11 выполняются для обеих веток из [сравнения SDL](technology-stack.md). Вариант SDL2 использует [PollEvent](https://wiki.libsdl.org/SDL2/SDL_PollEvent), [текстовый ввод](https://wiki.libsdl.org/SDL2/SDL_StartTextInput), [TTF](https://wiki.libsdl.org/SDL2_ttf/TTF_RenderUTF8_Blended) и [каналы Mixer](https://wiki.libsdl.org/SDL2_mixer/Mix_ChannelFinished). Вариант SDL3 описан ниже. Риски R05 и R06 относятся только к включению соответствующих опций. Для базового MVP проверить отказ от предложений GMCP и MCCP2 без потери соединения.
 
 ## R01 · P0 · SDL и asyncio
 

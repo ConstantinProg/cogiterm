@@ -1,0 +1,862 @@
+{
+  "packages": {
+    "PySDL2==0.9.17": "Public Domain / zlib",
+    "pysdl2-dll==2.32.10": "MPL-2.0",
+    "aiohappyeyeballs==2.7.1": "PSF-2.0",
+    "aiohttp==3.14.5": "Apache-2.0 AND MIT",
+    "aiosignal==1.4.0": "Apache 2.0",
+    "attrs==26.1.0": "MIT",
+    "certifi==2026.11.20": "MPL-2.0",
+    "charset-normalizer==3.5.3": "MIT",
+    "frozenlist==1.8.0": "Apache-2.0",
+    "idna==3.22": "BSD-3-Clause",
+    "multidict==7.3.0": "Apache-2.0",
+    "packaging==26.4": "Apache-2.0 OR BSD-2-Clause",
+    "propcache==0.5.4": "Apache-2.0",
+    "PySDL3==0.9.12b1": "MIT",
+    "requests==2.34.2": "Apache-2.0",
+    "urllib3==2.8.1": "MIT",
+    "yarl==1.25.1": "Apache-2.0",
+    "cogiprobe==1.0.0": "",
+    "orjson==3.12.0": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+    "orjson==3.13.0": "MPL-2.0 AND (Apache-2.0 OR MIT)",
+    "ansicon==1.89.0": "MPLv2.0",
+    "blessed==1.53.0": "MIT",
+    "jinxed==2.1.1": "MPLv2.0",
+    "telnetlib3==5.0.3": "ISC",
+    "wcwidth==0.9.6": ""
+  },
+  "pe": {
+    ".tools/m012/2/sdl2dll/dll/libavif-16.dll": {
+      "arch": "AMD64",
+      "sha256": "b6f6439b747009f7e5a83ee61a9ac8cdbd387faa25e6233d572a5855b4458f76",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libgme.dll": {
+      "arch": "AMD64",
+      "sha256": "50b739c925702d381e163e66887699eb980e03681577d8d7a19cd9972a315dea",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libogg-0.dll": {
+      "arch": "AMD64",
+      "sha256": "76344182f53695db65fca5921ab4e478cdf2f954d86628b27dab0fb9327bf2e7",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libopus-0.dll": {
+      "arch": "AMD64",
+      "sha256": "064aaa2aee76ac93df0f9ec78a670a49954e3f4ac1bc1fd70ebda2f035ccc073",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libopusfile-0.dll": {
+      "arch": "AMD64",
+      "sha256": "31f695d1e45596aa29a3fa4e694ce3a5355216ddc74d15f1b3739cc09bbda529",
+      "imports": [
+        "kernel32.dll",
+        "libogg-0.dll",
+        "libopus-0.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libtiff-5.dll": {
+      "arch": "AMD64",
+      "sha256": "32a7816d6480f06bc5b8b030f134852b0e2d9f07fc3a4c06e0419a7f3b77671b",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libwavpack-1.dll": {
+      "arch": "AMD64",
+      "sha256": "eb288e9e8d18e5477dcaffd49712daa393bcb58f8dbd988027a53a8684654ee7",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libwebp-7.dll": {
+      "arch": "AMD64",
+      "sha256": "6f9a53679ef7b9b55cd479bc5ef840e196368630e7930b8669bd3a1a6c0ddc75",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libwebpdemux-2.dll": {
+      "arch": "AMD64",
+      "sha256": "53645d4daf4379e8e454d28d6eaaf2949ab0f1686b2fc3edf529b5f2560dd971",
+      "imports": [
+        "kernel32.dll",
+        "libwebp-7.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/libxmp.dll": {
+      "arch": "AMD64",
+      "sha256": "53e9650b772fc510f70d5e307e8c7802fb205124113c1f1d994d2142b2b39d05",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/SDL2.dll": {
+      "arch": "AMD64",
+      "sha256": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4",
+      "imports": [
+        "advapi32.dll",
+        "gdi32.dll",
+        "imm32.dll",
+        "kernel32.dll",
+        "ole32.dll",
+        "oleaut32.dll",
+        "setupapi.dll",
+        "shell32.dll",
+        "user32.dll",
+        "version.dll",
+        "winmm.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/SDL2_gfx.dll": {
+      "arch": "AMD64",
+      "sha256": "d9116de4fb033c9311690e5b55813a47500d0a6a2f4381301c6b0a1b8cf4c539",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "kernel32.dll",
+        "sdl2.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/SDL2_image.dll": {
+      "arch": "AMD64",
+      "sha256": "2ca7ee6700aaa306ad47527a3e0452c92a0227bb5cb2ca065376e18896b21c33",
+      "imports": [
+        "kernel32.dll",
+        "sdl2.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/SDL2_mixer.dll": {
+      "arch": "AMD64",
+      "sha256": "0edd228575842920848b204cf7b9707d4159366d8ed7cee74c592462a3a503fd",
+      "imports": [
+        "kernel32.dll",
+        "sdl2.dll",
+        "winmm.dll"
+      ]
+    },
+    ".tools/m012/2/sdl2dll/dll/SDL2_ttf.dll": {
+      "arch": "AMD64",
+      "sha256": "86febaf2ca137e417808a646b5920cdd10d7093b30a2071abde40b012c923c3d",
+      "imports": [
+        "kernel32.dll",
+        "sdl2.dll"
+      ]
+    },
+    ".tools/m012/3/aiohttp/_http_parser.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "de8d12b3bdbded5f7cda7a1616d93bdf4ad151abfe5276e03ac2322601f2eb3d",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/aiohttp/_http_writer.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "4797c4dfc14423d4dcdcbde19692d8ed1744a68207b3c5a98e3b1625186037a8",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/aiohttp/_websocket/mask.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "ad05013c58a9d1b73cb29ce9999ba01d47eafa2e2c66bb52516f7ce0344aadb7",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/aiohttp/_websocket/reader_c.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "8bffce4d32d6920bd2a8a9619daddb97bd778efef9c8d50c9a7fe4620ec5c0bb",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/charset_normalizer/cd.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "94c2e018fdc66b62a2b874f651616da0d9e1447ed513c40df86f199188938585",
+      "imports": [
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/charset_normalizer/md.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "60c3b0aee1f476accb89d55cbff11ebca30bd649d5d94e258406d8f125949f94",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/multidict/_multidict.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "63209cf7309e364c103cadeed063263ca7c64ef89bff3bcdf2a6735e14934f5a",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/multidict/_testcapi.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "e469b3411b3fc660e5b0d9b6bbc0503f1aa32b134d0f74a821f5bacd7c34f083",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/propcache/_helpers_c.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "2ac2fbf7fc98263fcd914bc27c38548fe5b2dd301bb7c6f9e1a3dc7a5f8b77d9",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/3/yarl/_quoting_c.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "c0570d089c699300d1c43fed7f6d346ade4d20a1028243578d1baa1a4bf7dc67",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    ".tools/m012/dll3/libgme.dll": {
+      "arch": "AMD64",
+      "sha256": "3ed5e7b46de90067dc721e68b7e53c9437a847b12cfccee863370765160fcdd2",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/dll3/libogg-0.dll": {
+      "arch": "AMD64",
+      "sha256": "76344182f53695db65fca5921ab4e478cdf2f954d86628b27dab0fb9327bf2e7",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/dll3/libopus-0.dll": {
+      "arch": "AMD64",
+      "sha256": "064aaa2aee76ac93df0f9ec78a670a49954e3f4ac1bc1fd70ebda2f035ccc073",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/dll3/libopusfile-0.dll": {
+      "arch": "AMD64",
+      "sha256": "31f695d1e45596aa29a3fa4e694ce3a5355216ddc74d15f1b3739cc09bbda529",
+      "imports": [
+        "kernel32.dll",
+        "libogg-0.dll",
+        "libopus-0.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/dll3/libwavpack-1.dll": {
+      "arch": "AMD64",
+      "sha256": "e07f0623d14cbf19f6f3ee75ed6f45191088033e7167877a8ccbb41f1589f1a1",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/dll3/libxmp.dll": {
+      "arch": "AMD64",
+      "sha256": "5ad472c0178c804e87fa37c09d84db1f670253d7551d82e504129a90d71130b9",
+      "imports": [
+        "kernel32.dll",
+        "msvcrt.dll"
+      ]
+    },
+    ".tools/m012/dll3/SDL3.dll": {
+      "arch": "AMD64",
+      "sha256": "6cffcf8abea2d0368ac7685e1e9bdf02a4f8d02bc33f623801f5898de70c9aa1",
+      "imports": [
+        "advapi32.dll",
+        "gdi32.dll",
+        "imm32.dll",
+        "kernel32.dll",
+        "ole32.dll",
+        "oleaut32.dll",
+        "setupapi.dll",
+        "shell32.dll",
+        "user32.dll",
+        "version.dll",
+        "winmm.dll"
+      ]
+    },
+    ".tools/m012/dll3/SDL3_mixer.dll": {
+      "arch": "AMD64",
+      "sha256": "a5b00af676355a8f7048e42d949b2418c1c5ed733433360e691c1d6b0a26e9e3",
+      "imports": [
+        "kernel32.dll",
+        "sdl3.dll"
+      ]
+    },
+    ".tools/m012/dll3/SDL3_ttf.dll": {
+      "arch": "AMD64",
+      "sha256": "95a20af07f194f057b6e778bee0ce608d3c90c3dbd64a4b5120dc4879f43a6be",
+      "imports": [
+        "gdi32.dll",
+        "kernel32.dll",
+        "rpcrt4.dll",
+        "sdl3.dll",
+        "user32.dll",
+        "usp10.dll"
+      ]
+    },
+    ".tools/m013/nvda/nvdaControllerClient.dll": {
+      "arch": "AMD64",
+      "sha256": "7bb40ece6935f938e8ef29071dc615c43e0d68b149a2b23268bee7a3e9805767",
+      "imports": [
+        "kernel32.dll",
+        "rpcrt4.dll",
+        "user32.dll"
+      ]
+    },
+    "_asyncio.pyd": {
+      "arch": "AMD64",
+      "sha256": "c2ca9d043c5c278e77fd3554c0e4523704b36727a296efa9e9ec1a753c32e5b1",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_bz2.pyd": {
+      "arch": "AMD64",
+      "sha256": "738184ad0872066e38ef549600b1f49459f38e6b9b4af564312ca3cc150cd3bd",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_ctypes.pyd": {
+      "arch": "AMD64",
+      "sha256": "6262ce6ec412f061dbd832d60f8e50108a62a781270b8dc32d99ce1ea9943ead",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "libffi-8.dll",
+        "ole32.dll",
+        "oleaut32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_decimal.pyd": {
+      "arch": "AMD64",
+      "sha256": "925c12b304e2ace8bbcb4c2b6a11dc4b9278923d06318333d9be4e61f3177815",
+      "imports": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_elementtree.pyd": {
+      "arch": "AMD64",
+      "sha256": "09a26609ec66a1115dbc09f534b8bda893fe82e1cb4308c4270fd75ad0f1b77c",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_hashlib.pyd": {
+      "arch": "AMD64",
+      "sha256": "a0efb349afd22dae1f68131d4df4a725e776da6d3e066a4b79f1723df9b9e719",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "libcrypto-3.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_lzma.pyd": {
+      "arch": "AMD64",
+      "sha256": "efad2ef0f3497e6a19936d5fd035c0977f18af0631a93a1c62c0675c0f8d93d7",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_multiprocessing.pyd": {
+      "arch": "AMD64",
+      "sha256": "3f99b330a1baecb921e174c07aaffc448fd3c9b30d6e47dbd28f74524528866a",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "_overlapped.pyd": {
+      "arch": "AMD64",
+      "sha256": "c2fa6278d8b6014e247639ab17498a38d8e2032dc46eb4ddb700d0f798e36b98",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "_queue.pyd": {
+      "arch": "AMD64",
+      "sha256": "dfa0e01949d00e68d254fd7ac7c56c120ffd6a6bd5f6cdf90c492536d7530212",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_remote_debugging.pyd": {
+      "arch": "AMD64",
+      "sha256": "299606fd39406dfc5741e774adca9b99ddda8dd7602c5d331e48005a4ab62fd1",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "ntdll.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_socket.pyd": {
+      "arch": "AMD64",
+      "sha256": "09d85f9530fa065769ed2b3727a24ce2e1730ffc36edc9c34b5dce992ea5c12e",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "iphlpapi.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "rpcrt4.dll",
+        "vcruntime140.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "_sqlite3.pyd": {
+      "arch": "AMD64",
+      "sha256": "7abd8f7a36dee3d29cb7d1c8ae3cf5afd0523eed7fa7be775bc0ec493c55b73e",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "sqlite3.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_ssl.pyd": {
+      "arch": "AMD64",
+      "sha256": "3c4a35934438a29b92727e8a5d76fcde0b6c77715bdb7203e6f30727a0dd0e6e",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "crypt32.dll",
+        "kernel32.dll",
+        "libcrypto-3.dll",
+        "libssl-3.dll",
+        "python315.dll",
+        "vcruntime140.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "_uuid.pyd": {
+      "arch": "AMD64",
+      "sha256": "5465c1a14d2e9bbbf678a3684f339cfc68c3748dfa6935e64e1e9c7983d8e1de",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "rpcrt4.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_wmi.pyd": {
+      "arch": "AMD64",
+      "sha256": "8faef6a352e451dc680c4ca7b38897543e6681a058a7af8b1530edb8926165c5",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "ole32.dll",
+        "oleaut32.dll",
+        "propsys.dll",
+        "python315.dll",
+        "vcruntime140.dll",
+        "vcruntime140_1.dll"
+      ]
+    },
+    "_zoneinfo.pyd": {
+      "arch": "AMD64",
+      "sha256": "0e75ec768254520242a12c75ef0c19a15f3d2237cf0d8ac1aef28297a0e78f4b",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "_zstd.pyd": {
+      "arch": "AMD64",
+      "sha256": "6dd0be3d0b17fe0433207884f5380a8431ce1ca0918b67943d48a65dac7261a1",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "libcrypto-3.dll": {
+      "arch": "AMD64",
+      "sha256": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a",
+      "imports": [
+        "advapi32.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "crypt32.dll",
+        "kernel32.dll",
+        "user32.dll",
+        "vcruntime140.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "libffi-8.dll": {
+      "arch": "AMD64",
+      "sha256": "eff52743773eb550fcc6ce3efc37c85724502233b6b002a35496d828bd7b280a",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "libssl-3.dll": {
+      "arch": "AMD64",
+      "sha256": "bb341d208efc9bd568ee39200c7fe590057a4ffc08f1553978e11cd740e0caa9",
+      "imports": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "kernel32.dll",
+        "libcrypto-3.dll",
+        "vcruntime140.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "libtommath.dll": {
+      "arch": "AMD64",
+      "sha256": "c8174f43ffdc0c91e78b6a8673628868ad0ba0898f4e76e8ac41db0d2509950e",
+      "imports": [
+        "advapi32.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-private-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "kernel32.dll"
+      ]
+    },
+    "pyexpat.pyd": {
+      "arch": "AMD64",
+      "sha256": "1ff75f11b2b81c0c4c8df05a14de21d4edc3ce5da25a96fc646f73fd02e43949",
+      "imports": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "python.exe": {
+      "arch": "AMD64",
+      "sha256": "095bd96a1ed7aa196be8dfd6cee4d72b947e833c3688ae48a263dafd95aac88b",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "python3.dll": {
+      "arch": "AMD64",
+      "sha256": "ef21406ae119dc3515d67d59999e068c52bdf3bfc22105466ffd0b80d0cd8cbe",
+      "imports": []
+    },
+    "python315.dll": {
+      "arch": "AMD64",
+      "sha256": "5990517d05a764d579667a78f7d140450b924315a2776861f2853e8b618b414d",
+      "imports": [
+        "advapi32.dll",
+        "api-ms-win-core-path-l1-1-0.dll",
+        "api-ms-win-crt-conio-l1-1-0.dll",
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-process-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "bcrypt.dll",
+        "kernel32.dll",
+        "vcruntime140.dll",
+        "version.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "python3t.dll": {
+      "arch": "AMD64",
+      "sha256": "62161ff98268788523a2cd5cb94b647d0d0cd2ad867f9320a7972f4318164007",
+      "imports": []
+    },
+    "pythonw.exe": {
+      "arch": "AMD64",
+      "sha256": "dff6170e7140e502d2858d4adb06c07b42458093feae1372514ab2cf397c3697",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-locale-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "select.pyd": {
+      "arch": "AMD64",
+      "sha256": "6aa944f87aef99f4d18f8cb08d500cfd3fea47024154170dcf738aea002e0a74",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll",
+        "ws2_32.dll"
+      ]
+    },
+    "sets/3.12.0/orjson/orjson.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "59c11cf08ec840aba2b7f40ad2678d0c25c75937cf973af0ef3036a89c9beea9",
+      "imports": [
+        "api-ms-win-core-synch-l1-2-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "sets/3.13.0/orjson/orjson.cp315-win_amd64.pyd": {
+      "arch": "AMD64",
+      "sha256": "590aaaa0fd61682b89d303de81fb4e64dd5b975dbec084f607908c1121a22985",
+      "imports": [
+        "api-ms-win-core-synch-l1-2-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "site/ansicon/ANSI32.dll": {
+      "arch": "x86",
+      "sha256": "9e5683df5786702bfe62e6382420f0ff62de35abf7e256308fd41ad6df6d91b6",
+      "imports": [
+        "kernel32.dll"
+      ]
+    },
+    "site/ansicon/ANSI64.dll": {
+      "arch": "AMD64",
+      "sha256": "dc9bdf8c85a5474a9f3fb4537ed0de90802de0061028c5747d24eee04f463d52",
+      "imports": [
+        "kernel32.dll"
+      ]
+    },
+    "site/wcwidth/_wcwidth_c.pyd": {
+      "arch": "AMD64",
+      "sha256": "a80c704aead0bbcd7f743bfdbde48fb3878e3b8fd37bfd7d383bcd18422891f8",
+      "imports": [
+        "api-ms-win-crt-environment-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python3.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "sqlite3.dll": {
+      "arch": "AMD64",
+      "sha256": "2315ad5697237a82f2ff20be34325b09cbbb9b5d6d48c87105c859b8b6a80300",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-math-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "api-ms-win-crt-time-l1-1-0.dll",
+        "api-ms-win-crt-utility-l1-1-0.dll",
+        "kernel32.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "unicodedata.pyd": {
+      "arch": "AMD64",
+      "sha256": "e1345238a5b416e81a316d823b3c6d464acbdcfc02fcda169278b3996fa6fcbc",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "vcruntime140.dll": {
+      "arch": "AMD64",
+      "sha256": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+      "imports": [
+        "api-ms-win-crt-convert-l1-1-0.dll",
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-stdio-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll"
+      ]
+    },
+    "vcruntime140_1.dll": {
+      "arch": "AMD64",
+      "sha256": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+      "imports": [
+        "api-ms-win-crt-heap-l1-1-0.dll",
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "api-ms-win-crt-string-l1-1-0.dll",
+        "kernel32.dll",
+        "vcruntime140.dll"
+      ]
+    },
+    "winsound.pyd": {
+      "arch": "AMD64",
+      "sha256": "03ba267202cd39eddcb2c5ac63f8c5b6c0aa0ad392394f43b3d49dc49405d54d",
+      "imports": [
+        "api-ms-win-crt-runtime-l1-1-0.dll",
+        "kernel32.dll",
+        "python315.dll",
+        "user32.dll",
+        "vcruntime140.dll",
+        "winmm.dll"
+      ]
+    }
+  },
+  "unresolved": []
+}

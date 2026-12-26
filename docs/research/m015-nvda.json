@@ -1,0 +1,342 @@
+[
+  {
+    "scope": "sandbox",
+    "sdl": 2,
+    "mode": "split",
+    "quick": true,
+    "nvda": [
+      {
+        "phase": "warmup",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.2967000473290682,
+        "thread": 16368
+      },
+      {
+        "phase": "idle",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.21700002253055573,
+        "thread": 16368
+      },
+      {
+        "phase": "load",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.1770999515429139,
+        "thread": 16368
+      },
+      {
+        "phase": "burst",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 5.013099987991154,
+        "thread": 16368
+      },
+      {
+        "phase": "recovery",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.16300007700920105,
+        "thread": 16368
+      },
+      {
+        "phase": "hold",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.19019993487745523,
+        "thread": 16368
+      },
+      {
+        "phase": "cooldown",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.2294000005349517,
+        "thread": 16368
+      }
+    ]
+  },
+  {
+    "scope": "sandbox",
+    "sdl": 3,
+    "mode": "split",
+    "quick": true,
+    "nvda": [
+      {
+        "phase": "warmup",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 3.7013000110164285,
+        "thread": 14536
+      },
+      {
+        "phase": "idle",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.1751999370753765,
+        "thread": 14536
+      },
+      {
+        "phase": "load",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.20819995552301407,
+        "thread": 14536
+      },
+      {
+        "phase": "burst",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 5.265300045721233,
+        "thread": 14536
+      },
+      {
+        "phase": "recovery",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.18580001778900623,
+        "thread": 14536
+      },
+      {
+        "phase": "hold",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.15259999781847,
+        "thread": 14536
+      },
+      {
+        "phase": "cooldown",
+        "status": {
+          "reader": "NVDA",
+          "code": 1722,
+          "ready": false
+        },
+        "codes": {},
+        "elapsed_ms": 0.15919993165880442,
+        "thread": 14536
+      }
+    ]
+  },
+  {
+    "scope": "desktop",
+    "sdl": 2,
+    "mode": "split",
+    "quick": true,
+    "nvda": [
+      {
+        "phase": "warmup",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.3299000672996044,
+        "thread": 32052
+      },
+      {
+        "phase": "idle",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.16579998191446066,
+        "thread": 32052
+      },
+      {
+        "phase": "load",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.18729991279542446,
+        "thread": 32052
+      },
+      {
+        "phase": "burst",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.1501999795436859,
+        "thread": 32052
+      },
+      {
+        "phase": "recovery",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.17199991270899773,
+        "thread": 32052
+      },
+      {
+        "phase": "hold",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.170299899764359,
+        "thread": 32052
+      },
+      {
+        "phase": "cooldown",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.18810003530234098,
+        "thread": 32052
+      }
+    ]
+  },
+  {
+    "scope": "desktop",
+    "sdl": 3,
+    "mode": "split",
+    "quick": true,
+    "nvda": [
+      {
+        "phase": "warmup",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.29200001154094934,
+        "thread": 11460
+      },
+      {
+        "phase": "idle",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.22829999215900898,
+        "thread": 11460
+      },
+      {
+        "phase": "load",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.23779994808137417,
+        "thread": 11460
+      },
+      {
+        "phase": "burst",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 4.352599964477122,
+        "thread": 11460
+      },
+      {
+        "phase": "recovery",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.2229000674560666,
+        "thread": 11460
+      },
+      {
+        "phase": "hold",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.1968001015484333,
+        "thread": 11460
+      },
+      {
+        "phase": "cooldown",
+        "status": {
+          "reader": "NVDA",
+          "code": 0,
+          "ready": true
+        },
+        "codes": {},
+        "elapsed_ms": 0.14620006550103426,
+        "thread": 11460
+      }
+    ]
+  }
+]

@@ -1,0 +1,310 @@
+{
+  "zip_sha256": "14e01c40f8907ff292c16adfebcf2439fc4a8da822fc233496e7535a09e2dfa2",
+  "install": {
+    "initial": {
+      "native": "3.12.0",
+      "binary": "orjson.cp315-win_amd64.pyd",
+      "script": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      },
+      "package": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      }
+    },
+    "hash": "previous set verified",
+    "conflict": "previous set verified",
+    "tag": "previous set verified",
+    "directory": "previous set verified",
+    "updated": {
+      "native": "3.13.0",
+      "binary": "orjson.cp315-win_amd64.pyd",
+      "script": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      },
+      "package": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      }
+    },
+    "read_only": "previous set verified",
+    "rollback": {
+      "native": "3.12.0",
+      "binary": "orjson.cp315-win_amd64.pyd",
+      "script": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      },
+      "package": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      }
+    },
+    "final": {
+      "native": "3.13.0",
+      "binary": "orjson.cp315-win_amd64.pyd",
+      "script": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      },
+      "package": {
+        "cycles": 50,
+        "effects": 167,
+        "rejected": 17
+      }
+    }
+  },
+  "portable": {
+    "zip_bytes": 25432103,
+    "files": 1041,
+    "before": {
+      "A2": {
+        "versions": [
+          "2.32.10",
+          "2.24.0",
+          "2.8.2"
+        ],
+        "audio": "wasapi",
+        "socket_attempts": [],
+        "key_events": "passed"
+      },
+      "D2": {
+        "lines": 1800,
+        "inputs": 43,
+        "max_heartbeat_ms": 17.4506000475958
+      },
+      "A3": {
+        "versions": [
+          "3.4.22",
+          "3.2.2",
+          "3.2.6"
+        ],
+        "audio": "wasapi",
+        "socket_attempts": [],
+        "key_events": "passed"
+      },
+      "D3": {
+        "lines": 1800,
+        "inputs": 43,
+        "max_heartbeat_ms": 19.605200039222836
+      },
+      "replay": 15,
+      "loopback": 15,
+      "extensions": {
+        "native": "3.13.0",
+        "binary": "orjson.cp315-win_amd64.pyd",
+        "script": {
+          "cycles": 50,
+          "effects": 167,
+          "rejected": 17
+        },
+        "package": {
+          "cycles": 50,
+          "effects": 167,
+          "rejected": 17
+        }
+      }
+    },
+    "after": {
+      "A2": {
+        "versions": [
+          "2.32.10",
+          "2.24.0",
+          "2.8.2"
+        ],
+        "audio": "wasapi",
+        "socket_attempts": [],
+        "key_events": "passed"
+      },
+      "D2": {
+        "lines": 1800,
+        "inputs": 43,
+        "max_heartbeat_ms": 15.560399973765016
+      },
+      "A3": {
+        "versions": [
+          "3.4.22",
+          "3.2.2",
+          "3.2.6"
+        ],
+        "audio": "wasapi",
+        "socket_attempts": [],
+        "key_events": "passed"
+      },
+      "D3": {
+        "lines": 1800,
+        "inputs": 42,
+        "max_heartbeat_ms": 18.54820002336055
+      },
+      "replay": 15,
+      "loopback": 15,
+      "extensions": {
+        "native": "3.13.0",
+        "binary": "orjson.cp315-win_amd64.pyd",
+        "script": {
+          "cycles": 50,
+          "effects": 167,
+          "rejected": 17
+        },
+        "package": {
+          "cycles": 50,
+          "effects": 167,
+          "rejected": 17
+        }
+      }
+    },
+    "missing": "Отсутствует библиотека SDL3_ttf.dll"
+  },
+  "comparison": {
+    "python": {
+      "bytes": 58592551,
+      "process_ms": [
+        178.64,
+        182.74,
+        151.3,
+        165.64,
+        171.86,
+        163.96,
+        182.72,
+        169.06,
+        202.09,
+        155.0
+      ],
+      "mailbox": true
+    },
+    "probe": {
+      "bytes": 25612033,
+      "process_ms": [
+        184.41,
+        177.39,
+        165.75,
+        176.38,
+        163.24,
+        195.12,
+        150.52,
+        170.92,
+        179.44,
+        187.92
+      ],
+      "mailbox": false
+    },
+    "fixed": {
+      "bytes": 25653488,
+      "process_ms": [
+        206.51,
+        172.59,
+        206.73,
+        183.66,
+        170.01,
+        174.56,
+        174.89,
+        174.69,
+        191.08,
+        192.12
+      ],
+      "mailbox": true
+    }
+  },
+  "nvda": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "action": "detect",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.2281,
+        "reader": "NVDA",
+        "code": 1722,
+        "ready": false
+      }
+    ],
+    "load_ms": 3.1388
+  },
+  "nvda-user": {
+    "python": "3.15.3",
+    "os": "10.0.26300",
+    "action": "detect",
+    "samples": [
+      {
+        "call": "detect",
+        "ms": 0.5702,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0654,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0501,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0534,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.045,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0449,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0412,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0379,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.0375,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      },
+      {
+        "call": "detect",
+        "ms": 0.038,
+        "reader": "NVDA",
+        "code": 0,
+        "ready": true
+      }
+    ],
+    "load_ms": 3.508
+  }
+}
